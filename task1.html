@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dark Mode Toggle</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: #333;
+      color: white;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #555;
+    }
+
+    .dark-mode {
+      background-color: #121212;
+      color: #f1f1f1;
+    }
+
+    .light-mode {
+      background-color: #ffffff;
+      color: #000000;
+    }
+  </style>
+</head>
+<body class="light-mode">
+
+  <h1>Light / Dark Mode Toggle</h1>
+  <button id="toggle-btn">Switch to Dark Mode</button>
+
+  <script>
+        const body = document.body;
+    const toggleBtn = document.getElementById('toggle-btn');
+
+    toggleBtn.addEventListener('click', () => {
+      // Toggle the classes on body
+      body.classList.toggle('dark-mode');
+      body.classList.toggle('light-mode');
+
+      // Change button text accordingly
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = 'Switch to Light Mode';
+      } else {
+        toggleBtn.textContent = 'Switch to Dark Mode';
+      }
+    });
+    
+  </script>
+
+  
+
+</body>
+</html>

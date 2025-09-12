@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Grading System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: transparent;
+      border: 1px solid lightblue;
+      border-radius: 7px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .grades-section {
+      margin-top: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Student Grading System</h1>
+  </header>
+
+  <section class="student-info">
+    <h2>Student Information</h2>
+    <div class="form-group">
+      <label for="student-name">Name:</label>
+      <input type="text" id="student-name" placeholder="Enter student name">
+    </div>
+    <div class="form-group">
+      <label for="student-score">Score:</label>
+      <input type="text" id="student-score" placeholder="Enter score">
+    </div>
+    <button onclick="calculateResult()">Check Result</button>
+  </section>
+
+  <section class="grades-section">
+    <h2>Entered Grades</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Score</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody id="body">
+        <!-- Example static row -->
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+<script>
+let list =  []
+let grade
+
+    function calculateResult() {
+        let name = document.getElementById("student-name").value
+        let score = document.getElementById("student-score").value
+
+        if (score <= 30) {
+            console.log("Poor");
+            grade = "F"
+            
+        } else if (score <= 40) {
+            console.log("fair");
+            grade = "E"
+            
+        }else if (score <= 50) {
+            console.log("good");
+            grade = "D"
+        } else if (score <= 60) {
+            console.log("very good");
+            grade = "C"
+            
+        } else if (score <= 70) {
+            console.log("Excellent");
+            grade = "B"
+            
+        } else if (score <= 100) {
+            console.log("Distinct");
+            grade = "A"
+            
+        } else {
+            console.log("authorized error");
+            
+        }
+
+        let student = {
+            name: name,
+            score: score,
+            grade: grade
+
+        }
+        list.push(student)
+        console.log(list);
+
+        
+         
+
+        document.getElementById("body").innerHTML += ""
+
+        for (let x = 0; x < list.length; x++) {
+            document.getElementById("body").innerHTML = ` 
+             <tr>
+          <td>${list[x].name}</td>
+          <td>${list[x].score}</td>
+          <td>${list[x].grade}</td>
+        </tr>
+            `
+            
+        }
+        
+    }
+</script>
+
+</body>
+</html>

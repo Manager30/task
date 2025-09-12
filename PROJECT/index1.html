@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .hero {
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://weatherappchecker.netlify.app/static/media/sunBg.13378c1945b2be657095.jpg') no-repeat center center/cover;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .weather-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            width: 100%;
+            max-width: 350px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            animation: slideIn 0.5s ease-in-out;
+        }
+
+        .weather-card h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .weather-card .temperature {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .weather-card .description {
+            font-size: 1.2rem;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+            color: #ddd;
+        }
+
+        .weather-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .weather-details div {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+        }
+
+        .weather-details div span {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        .search-bar {
+            margin-bottom: 20px;
+        }
+
+        .search-bar input {
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 1rem;
+            outline: none;
+            transition: background 0.3s;
+        }
+
+        .search-bar input::placeholder {
+            color: #ccc;
+        }
+
+        .search-bar input:focus {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .weather-card {
+                max-width: 100%;
+                margin: 0 20px;
+            }
+
+            .hero {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="weather-card">
+            <h1>City Weather</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Enter city name">
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+                <p>LOCATION</p>
+                <p>NIGERIAN</p>
+            </div> <br>
+            <div style="display: flex; justify-content: space-between;">
+                <p>DESCRIPTION</p>
+                <p>OVERCAST CLOUDS</p>
+            </div> <br> <br>
+            <hr>           
+            <div class="temperature">24°C</div>
+            <div class="description">Clear Sky</div>
+            <div class="weather-details">
+                <div>
+                    <span>Humidity</span>
+                    65%
+                </div>
+                <div>
+                    <span>Wind Speed</span>
+                    10 km/h
+                </div>
+                <div>
+                    <span>Pressure</span>
+                    1012 hPa
+                </div>
+                <div>
+                    <span>Feels Like</span>
+                    22°C
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+</body>
+</html>

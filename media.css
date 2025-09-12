@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* .media{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.col{
+    height: 30vh;
+    background-color: red;
+}
+.font{
+    font-size: 70px;
+    color: blue;
+}
+@media  (max-width:760px) {
+    .media{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .col{
+        background-color: black;
+    }
+    .font{
+        font-size: 40px;
+    }
+}
+@media  (max-width:460px) {
+    .media{
+        grid-template-columns: repeat(1 1fr);
+    }
+} */
+
+
+
+.section{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0, 0.514), rgba(0,0,0,0.432)), url(https://images.pexels.com/photos/12592295/pexels-photo-12592295.jpeg?auto=compress&bri=5&cs=tinysrgb&fit=crop&h=500&sharp=10&w=1400&dpr=1);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 20px;
+}
+.section h1{
+    font-size: 50px;
+}
+.section p{
+    font-size: 20px;
+
+}
+.section a{
+    background-color: white;
+    color: green;
+    font-size: 22px;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 10px 30px;
+}
+@media (max-width: 760px) {
+    .section p{
+        font-size: 17px;
+    }
+}
+@media (max-width: 460px) {
+    .section p{
+        font-size: 14px;
+    }
+}
+.shop{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,  1fr);
+    gap: 20px;
+}
+.products{
+    height: 50vh;
+}
+.shop1{
+    background: url(https://robbreport.com/wp-content/uploads/2024/08/temerario01.jpg?w=1200)
+
+}
+.products-image{
+    height: 80%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price p{
+    color: red;
+    font-size: 10px;
+}
+.price a{
+    text-decoration: none;
+    font-size: 10px;
+    padding: 5px 20px;
+    background-color: red;
+    color: white;
+}
+
+@media (max-width: 780px) {
+    .shop{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 460px) {
+    .shop{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
